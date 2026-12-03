@@ -100,6 +100,7 @@ h3 { font-size: 1.12rem; line-height: 1.55; }
 .two-columns, .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin-top: 1.05rem; }
 .two-columns article > ul { margin: .5rem 0 0; padding-inline-start: 1.25rem; }
 .two-columns article li + li, .list li + li { margin-top: .45rem; }
+#research .two-columns article:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .skills-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .skills-grid article { background: rgba(255, 255, 255, .032); border: 1px solid var(--line); border-radius: 12px; padding: .8rem; }
 .skills-grid p { margin-top: .25rem; color: var(--muted); }
@@ -440,20 +441,39 @@ SUQgCls8N2Q2ZDZiMGQ3MGI0ZDIwNjc5MjYwZDJhZmZjOWEzZTM+PDdkNmQ2YjBkNzBiNGQyMDY3OTI2
         </ul>
         <div class="two-columns">
           <article>
+            <h3>Advanced Hydrological Modeling</h3>
+            <ul>
+              <li>Catchment-scale modelling with SWAT and SWAT+ to assess the effects of climate and land-use change on runoff, snowmelt and low flows.</li>
+              <li>Assessment of drought and water availability in arid and semi-arid river basins.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Machine Learning &amp; Data-Driven Models</h3>
+            <ul>
+              <li>Machine learning for precipitation downscaling, streamflow forecasting and river water quality analysis.</li>
+              <li>Reproducible modelling workflows in Python and R, including LSTM for streamflow and XGBoost for water quality.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Climate Change Impacts &amp; Adaptation</h3>
+            <ul>
+              <li>Assessment of future water availability and uncertainty using CMIP6 climate ensembles, alongside analysis of historical precipitation and temperature extremes with ERA5.</li>
+              <li>Analysis of streamflow trends, seasonality and abrupt shifts in the Middle East and Central Asia, including the Karkheh River Basin, to inform adaptation planning.</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Remote Sensing &amp; Big-Data Analytics</h3>
+            <ul>
+              <li>Integration of satellite observations and geospatial data with hydrological analysis at the catchment scale.</li>
+              <li>Reproducible processing of gridded climate and Earth observation data using Python, GIS and Google Earth Engine.</li>
+            </ul>
+          </article>
+          <article>
             <h3>Water Resources Planning &amp; Management</h3>
-            <ul><li>WEAP modelling of water supply, demand and allocation across planning scenarios.</li><li>Multi-reservoir management and optimisation of water allocation and cropping patterns.</li></ul>
-          </article>
-          <article>
-            <h3>Catchment Hydrology</h3>
-            <ul><li>SWAT modelling of runoff, snowmelt and low flows under climate and land-use change.</li><li>Water availability in arid and semi-arid river basins.</li></ul>
-          </article>
-          <article>
-            <h3>Hydroclimatic Extremes &amp; Climate Impacts</h3>
-            <ul><li>Flow trends, seasonality and abrupt shifts across the Middle East and Central Asia, including the Karkheh River Basin.</li><li>CMIP6 ensemble uncertainty, ERA5 reanalysis, and precipitation and temperature extremes.</li></ul>
-          </article>
-          <article>
-            <h3>Data-Driven Hydrology</h3>
-            <ul><li>Machine learning for precipitation downscaling, streamflow forecasting and water quality analysis.</li><li>Reproducible workflows integrating Earth observation and geospatial data.</li></ul>
+            <ul>
+              <li>WEAP scenario analysis to evaluate water supply and demand and compare allocation options.</li>
+              <li>Many-objective optimisation of water allocation and cropping patterns in multi-reservoir systems with competing water demands.</li>
+            </ul>
           </article>
         </div>
       </section>
